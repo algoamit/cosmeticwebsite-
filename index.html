@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Glow Cosmetics</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header>
+    <div class="container header-container">
+      <div class="logo">
+        <img src="image/logo image.png" alt="Glow Logo">
+        <h1>Glow Cosmetics</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Enhance Your Natural Beauty</h2>
+      <p>Explore premium skincare and cosmetics designed for radiant skin.</p>
+    </div>
+  </section>
+
+  <section class="search-section">
+    <input type="text" id="searchBar" placeholder="Search products..." onkeyup="filterProducts()">
+  </section>
+
+  <section class="gallery">
+    <div class="container">
+      <h2>Our Collection</h2>
+      <div class="gallery-grid" id="productGrid">
+        <!-- 10 product cards -->
+        <div class="product-card">
+          <img src="image/image1.png" alt="Product 1">
+          <h3>Product 1</h3>
+          <p>₹199</p>
+          <button onclick="addToCart('Product 1')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="image/image2.png" alt="Product 2">
+          <h3>Product 2</h3>
+          <p>₹249</p>
+          <button onclick="addToCart('Product 2')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="image/image3.png" alt="Product 3">
+          <h3>Product 3</h3>
+          <p>₹299</p>
+          <button onclick="addToCart('Product 3')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="image/image4.png" alt="Product 4">
+          <h3>Product 4</h3>
+          <p>₹349</p>
+          <button onclick="addToCart('Product 4')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="image/image5.png" alt="Product 5">
+          <h3>Product 5</h3>
+          <p>₹399</p>
+          <button onclick="addToCart('Product 5')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="image/image6.png" alt="Product 6">
+          <h3>Product 6</h3>
+          <p>₹449</p>
+          <button onclick="addToCart('Product 6')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="image/image7.png" alt="Product 7">
+          <h3>Product 7</h3>
+          <p>₹499</p>
+          <button onclick="addToCart('Product 7')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="image/image8.png" alt="Product 8">
+          <h3>Product 8</h3>
+          <p>₹549</p>
+          <button onclick="addToCart('Product 8')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="image/image9.png" alt="Product 9">
+          <h3>Product 9</h3>
+          <p>₹599</p>
+          <button onclick="addToCart('Product 9')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="image/image10.png" alt="Product 10">
+          <h3>Product 10</h3>
+          <p>₹649</p>
+          <button onclick="addToCart('Product 10')">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cart">
+    <div class="container">
+      <h3>Shopping Cart</h3>
+      <ul id="cartItems"></ul>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-container">
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-whatsapp"></i></a>
+      </div>
+      <p>Contact us: atrr54@gmail.com | +91 99234 58945</p>
+      <p>&copy; 2025 Glow Cosmetics. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
